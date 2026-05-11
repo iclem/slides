@@ -1,0 +1,19 @@
+go.mod
+  s_4e5caf91b30976::t_d82125caa05b97 3,9-10,14,20,24,27-28,30,32,35,38,40-41,43-44,51-54,56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.4",
+  "base_commit_sha": "0892ceb6dd5c266d4d0c703c400cb4f7f8ff6f27",
+  "prompts": {},
+  "sessions": {
+    "s_4e5caf91b30976": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "f85fa7ac-e206-4a82-bddf-374a90fc675b",
+        "model": "unknown"
+      },
+      "human_author": "Clement Idelon <clement.idelon@lengow.com>"
+    }
+  }
+}
